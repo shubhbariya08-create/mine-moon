@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Hetsi 🌙</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Poppins',sans-serif;
+  height:100vh;
+  overflow:hidden;
+  background:radial-gradient(circle at center, #2b2e4a, #0b0c1a);
+  color:#eef0ff;
+}
+
+/* Moon ripple */
+.moon{
+  position:absolute;
+  top:50%;
+  left:50%;
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.06);
+  transform:translate(-50%,-50%);
+  animation:ripple 5s infinite ease-out;
+}
+@keyframes ripple{
+  0%{box-shadow:0 0 0 0 rgba(255,255,255,.25)}
+  100%{box-shadow:0 0 0 140px rgba(255,255,255,0)}
+}
+
+/* Screen */
+.screen{
+  position:relative;
+  z-index:2;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+/* Note */
+.note{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(10px);
+  border-radius:22px;
+  padding:28px;
+  max-width:380px;
+  box-shadow:0 0 30px rgba(255,255,255,0.15);
+  animation:fadeIn 2s ease forwards;
+}
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px)}
+  to{opacity:1; transform:translateY(0)}
+}
+
+h1{
+  font-family:'Pacifico',cursive;
+  color:#f2f3ff;
+  margin-bottom:14px;
+  text-shadow:0 0 14px rgba(255,255,255,.35);
+}
+
+p{
+  color:#d8dcff;
+  font-size:15px;
+  line-height:1.7;
+}
+
+/* subtle grain */
+body::after{
+  content:"";
+  position:fixed;
+  top:0;left:0;
+  width:100%;height:100%;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="moon"></div>
+
+<div class="screen">
+  <div class="note">
+    <h1>Dear Hetsi, 🌙</h1>
+    <p>
+There’s a quiet beauty in you that doesn’t try to be noticed, yet it always is.
+Your eyes carry a softness, your smile feels genuine, and your nature is warm in a way that brings comfort without effort.
+
+And honestly…<br><br>
+<b>when you blink your eyes, my heart gets stolen.</b>
+    </p>
+  </div>
+</div>
+
+</body>
+</html>
